@@ -183,7 +183,3 @@ nums.reverse();    // Reverses the list
 | `sort()` | O(n log n) |
 | `reverse()` | O(n) |
 | `empty()` | O(1) |
-
-## 11. Key Takeaway
-
-`std::forward_list` is useful when you need a lightweight singly linked list with efficient insertion and deletion at the beginning or after a known node.
