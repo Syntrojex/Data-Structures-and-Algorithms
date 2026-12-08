@@ -114,8 +114,3 @@ while (!st.empty())
 | `pop()` | O(1) |
 | `size()` | O(1) |
 | `empty()` | O(1) |
-
-## 9. Key Takeaway
-
-`std::stack` is useful for LIFO problems such as balanced parentheses, expression evaluation, and next greater element.
-
