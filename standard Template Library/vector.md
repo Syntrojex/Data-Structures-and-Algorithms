@@ -185,7 +185,3 @@ reverse(nums.begin(), nums.end());            // Reverses elements
 | `find()` | O(n) |
 | `sort()` | O(n log n) |
 | `erase()` in middle | O(n) |
-
-## 11. Key Takeaway
-
-`std::vector` is best when you need fast index-based access, dynamic sizing, and efficient insertion or deletion at the end.
