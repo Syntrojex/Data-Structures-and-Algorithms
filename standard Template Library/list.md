@@ -182,7 +182,3 @@ nums.reverse();   // Reverses the list
 | `sort()` | O(n log n) |
 | `reverse()` | O(n) |
 | `erase(iterator)` | O(1) |
-
-## 11. Key Takeaway
-
-`std::list` is useful when frequent insertion and deletion at known positions are required. It does not provide fast index-based access.
