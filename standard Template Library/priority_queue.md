@@ -133,7 +133,3 @@ while (!pq.empty())
 | `pop()` | O(log n) |
 | `size()` | O(1) |
 | `empty()` | O(1) |
-
-## 9. Key Takeaway
-
-`std::priority_queue` is best when you repeatedly need to access and remove the largest or smallest element efficiently. It is commonly used to implement max heaps and min heaps.
