@@ -115,7 +115,3 @@ while (!q.empty())
 | `pop()` | O(1) |
 | `size()` | O(1) |
 | `empty()` | O(1) |
-
-## 9. Key Takeaway
-
-`std::queue` is useful for FIFO processing, especially in Breadth First Search (BFS), level order traversal, and scheduling problems.
