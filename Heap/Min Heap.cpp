@@ -6,6 +6,7 @@ class MinHeap {
 	int count;
 	int capacity;
 
+// heapify-up is also called sift-up or bubble-up same is the case with heapify-down
 	void heapifyUp(int i)
 	{
 		while (i > 0)
