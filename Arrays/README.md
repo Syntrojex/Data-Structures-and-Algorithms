@@ -1,4 +1,4 @@
-# Dynamic Array
+<h1 align="center">Array</h1>
 
 A complete **Dynamic Array implementation in C++** covering resizing, insertion, deletion, update, searching, duplicate removal, reversal, rotation, and multiple sorting algorithms — implemented from scratch using raw pointers.
 
