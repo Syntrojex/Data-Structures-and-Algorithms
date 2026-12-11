@@ -6,7 +6,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Topic-Data%20Structures%20and%20Algorithms-orange?style=for-the-badge" alt="Data Structures">
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-orange?style=for-the-badge" alt="Data Structures and Algorithms">
+  <img src="https://img.shields.io/badge/PRs-welcome-success?style=for-the-badge" alt="PRs welcome">
 </p>
 
 ---
@@ -53,70 +54,32 @@ Data-Structures-and-Algorithms
 ---
 
 ## 🧩 Topics at a Glance
-
+ 
 ### 🔹 Linear Data Structures
-
-| Topic | What is inside | Docs |
+ 
+| Topic | What it is | Docs |
 |---|---|---|
-| **Arrays** | Dynamic array with `regrow()`, insertion, deletion, search, rotation, five sorts | [Arrays](Arrays) |
-| **Singly Linked List** | Custom iterator, copy constructor, reverse, find middle, sorting, duplicate removal | [Singly Linked List](Linked%20Lists/1-Singly%20Linked%20List) |
-| **Doubly Linked List** | Two-way traversal, insertion and deletion at any position | [Doubly Linked List](Linked%20Lists/2-Doubly%20Linked%20List) |
-| **Stack (Array Based)** | `push`, `pop`, `top`, overflow and underflow checks | [Array Based Stack](Stack/Array%20Based) |
-| **Stack (Node Based)** | Dynamic stack with no capacity limit | [Node Based Stack](Stack/Node%20Based) |
-| **Stack Applications** | Bracket matching, infix to postfix, postfix evaluation | [Stack Operations](Stack/Stack%20Operations) |
-| **Max / Min Stack** | Constant-time maximum and minimum with a helper stack | [Types of Stack](Stack/Types%20of%20Stack) |
-| **Queue (Array Based)** | Circular queue | [Array Based Queue](Queue/Array%20Based) |
-| **Queue (Node Based)** | Linked queue with `front` and `rear` | [Node Based Queue](Queue/Node%20Based) |
-
+| **Arrays** | Dynamic array: a resizable list of elements | [Arrays](Arrays) |
+| **Linked Lists** | Nodes connected by pointers (singly and doubly linked) | [Linked Lists](Linked%20Lists) |
+| **Stack** | Last In, First Out (LIFO) | [Stack](Stack) |
+| **Queue** | First In, First Out (FIFO) | [Queue](Queue) |
+ 
 ### 🔹 Non-Linear Data Structures
-
-| Topic | What is inside | Docs |
+ 
+| Topic | What it is | Docs |
 |---|---|---|
-| **Binary Search Tree** | Insert, search, delete, traversals | [BST](Trees/BST) |
-| **AVL Tree** | Balance factor, LL / RR / LR / RL rotations | [AVL](Trees/AVL) |
-| **Heap** | Max Heap and Min Heap with heapify | [Heap](Heap) |
-| **Hash Maps** | Open addressing (linear probing, rehashing) and separate chaining | [HashMaps](HashMaps) |
-| **Graphs** | Adjacency list / matrix / weighted list, BFS, DFS, cycle detection | [Graphs](Graphs) |
-
-### 🔹 Algorithms
-
-| Algorithm | Best | Average | Worst | Stable |
-|---|---|---|---|---|
-| Bubble Sort | `O(n)` | `O(n²)` | `O(n²)` | ✅ |
-| Selection Sort | `O(n²)` | `O(n²)` | `O(n²)` | ❌ |
-| Insertion Sort | `O(n)` | `O(n²)` | `O(n²)` | ✅ |
-| Shell Sort | `O(n log n)` | depends on gaps | `O(n²)` | ❌ |
-| Merge Sort | `O(n log n)` | `O(n log n)` | `O(n log n)` | ✅ |
-| Quick Sort | `O(n log n)` | `O(n log n)` | `O(n²)` | ❌ |
-| Heap Sort | `O(n log n)` | `O(n log n)` | `O(n log n)` | ❌ |
-| Counting Sort | `O(n + k)` | `O(n + k)` | `O(n + k)` | version dependent |
-| Bucket Sort | `O(n + k)` | `O(n + k)` | `O(n²)` | ✅ |
-| Radix Sort | `O(d(n + b))` | `O(d(n + b))` | `O(d(n + b))` | ✅ |
-| Tim Sort | `O(n)` | `O(n log n)` | `O(n log n)` | ✅ |
-
-Full explanations, traces and code: [Sorting](Sorting).
-
-### 🔹 STL Reference
-
-Short cheat sheets for the library containers: `vector`, `list`, `forward_list`, `stack`, `queue`, `priority_queue`, `unordered_map` and `utility`. See [standard Template Library](standard%20Template%20Library).
-
----
-
-## ⏱️ Complexity Quick Reference
-
-| Structure | Access | Search | Insert | Delete |
-|---|---|---|---|---|
-| Array | `O(1)` | `O(n)` | `O(n)` | `O(n)` |
-| Singly / Doubly Linked List | `O(n)` | `O(n)` | `O(1)` at head | `O(1)` at head |
-| Stack | `O(n)` | `O(n)` | `O(1)` | `O(1)` |
-| Queue | `O(n)` | `O(n)` | `O(1)` | `O(1)` |
-| Binary Search Tree | - | `O(h)` | `O(h)` | `O(h)` |
-| AVL Tree | - | `O(log n)` | `O(log n)` | `O(log n)` |
-| Heap | `O(1)` top | `O(n)` | `O(log n)` | `O(log n)` |
-| Hash Table | - | `O(1)` avg | `O(1)` avg | `O(1)` avg |
-
-`h` is the height of the tree: `O(n)` for a skewed BST, `O(log n)` when balanced.
-
+| **Trees** | Hierarchical data: Binary Search Tree and self-balancing AVL | [Trees](Trees) |
+| **Heap** | Complete tree in an array with max / min always on top | [Heap](Heap) |
+| **Hash Maps** | Key to index lookup in `O(1)` average, with collision handling | [HashMaps](HashMaps) |
+| **Graphs** | Vertices connected by edges (list and matrix) | [Graphs](Graphs) |
+ 
+### 🔹 Also Included
+ 
+| Topic | What it is | Docs |
+|---|---|---|
+| **Sorting** | 11 ways of arranging elements in order | [Sorting](Sorting) |
+| **STL Reference** | Cheat sheets for ready-made C++ containers | [standard Template Library](standard%20Template%20Library) |
+ 
 ---
  
 ## 🤝 Contributing
