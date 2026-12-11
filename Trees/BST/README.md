@@ -1,4 +1,4 @@
-# Binary Search Tree (BST)
+<h1 align="center">Binary Search Tree (BST)</h1>
 
 A complete **Binary Search Tree implementation in C++** covering recursive insertion, search, deletion (all three cases), update, min/max, the three depth-first traversals, and two ways of doing level-order traversal.
 
