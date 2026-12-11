@@ -29,26 +29,31 @@ Every topic has its own folder with:
 ```text
 Data-Structures-and-Algorithms
 │
-├── Arrays/                      Dynamic array with sorting, rotation, searching
+├── Arrays/
+|
 ├── Linked Lists/
-│   ├── 1-Singly Linked List/    Iterator, insert/delete, reverse, sort, rotate
-│   └── 2-Doubly Linked List/    Forward and backward traversal, tail operations
+│   ├── 1-Singly Linked List/
+│   └── 2-Doubly Linked List/
+|
 ├── Stack/
-│   ├── Array Based/             Fixed-capacity stack on an array
-│   ├── Node Based/              Stack on linked nodes
-│   ├── Stack Operations/        Bracket validation, infix → postfix, postfix evaluation
-│   └── Types of Stack/          Max Stack, Min Stack (O(1) getMax / getMin)
+│   ├── Array Based/
+│   ├── Node Based/
+│   ├── Stack Operations/
+│   └── Types of Stack/
+|
 ├── Queue/
-│   ├── Array Based/             Circular queue
-│   └── Node Based/              Queue with front and rear pointers
+│   ├── Array Based/
+│   └── Node Based/
+|
 ├── Trees/
-│   ├── BST/                     Binary Search Tree
-│   └── AVL/                     Self-balancing tree with rotations
-├── Heap/                        Max Heap and Min Heap
-├── HashMaps/                    Open Addressing and Separate Chaining
-├── Graphs/                      Adjacency List, Adjacency Matrix, Weighted List
-├── Sorting/                     11 sorting algorithms
-└── standard Template Library/   STL cheat sheets (vector, list, stack, queue, ...)
+│   ├── BST/
+│   └── AVL/
+|
+├── Heap/
+├── HashMaps/
+├── Graphs/
+├── Sorting/
+└── standard Template Library/
 ```
 
 ---
