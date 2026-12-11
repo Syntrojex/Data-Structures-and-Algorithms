@@ -6,17 +6,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Standard-C%2B%2B11%20and%20above-blue?style=for-the-badge" alt="C++11+">
-  <img src="https://img.shields.io/badge/Topic-Data%20Structures-orange?style=for-the-badge" alt="Data Structures">
-  <img src="https://img.shields.io/badge/Topic-Algorithms-red?style=for-the-badge" alt="Algorithms">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Sorting%20Algorithms-11-brightgreen?style=flat-square" alt="11 sorting algorithms">
-  <img src="https://img.shields.io/badge/Data%20Structures-12%2B-brightgreen?style=flat-square" alt="12+ data structures">
-  <img src="https://img.shields.io/badge/STL%20Notes-8-brightgreen?style=flat-square" alt="8 STL notes">
-  <img src="https://img.shields.io/badge/Docs-README%20per%20topic-informational?style=flat-square" alt="README per topic">
-  <img src="https://img.shields.io/badge/PRs-welcome-success?style=flat-square" alt="PRs welcome">
+  <img src="https://img.shields.io/badge/Topic-Data%20Structures%20and%20Algorithms-orange?style=for-the-badge" alt="Data Structures">
 </p>
 
 ---
