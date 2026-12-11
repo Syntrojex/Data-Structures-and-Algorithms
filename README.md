@@ -20,7 +20,6 @@ Every topic has its own folder with:
 
 - 💻 **Clean source code** with short comments explaining each step
 - 📝 **A detailed README** that documents every function with its purpose, code, time complexity and space complexity
-- 📊 **Diagrams and traces** (ASCII) so the idea is visible, not just the code
 
 ---
 
