@@ -23,18 +23,6 @@ Every topic has its own folder with:
 
 ---
 
-## 🗂️ Table of Contents
-
-- [Repository Structure](#-repository-structure)
-- [Topics at a Glance](#-topics-at-a-glance)
-- [Complexity Quick Reference](#-complexity-quick-reference)
-- [Suggested Learning Path](#-suggested-learning-path)
-- [How to Compile and Run](#-how-to-compile-and-run)
-- [Coding Style](#-coding-style)
-- [Contributing](#-contributing)
-
----
-
 ## 📁 Repository Structure
 
 ```text
