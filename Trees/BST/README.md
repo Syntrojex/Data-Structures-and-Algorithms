@@ -4,7 +4,7 @@ A complete **Binary Search Tree implementation in C++** covering recursive inser
 
 ## 📌 Overview
 
-A Binary Search Tree is a binary tree in which each node stores a value and can have up to two children. For every node, all values in its **left subtree are smaller** and all values in its **right subtree are larger**. Duplicate values are ignored.
+A Binary Search Tree is a binary tree where each node stores a value and can have up to two children. For every node, all values in its **left subtree are smaller** and all values in its **right subtree are larger**. Duplicate values are ignored.
 
 ```text
             [50]
@@ -14,7 +14,7 @@ A Binary Search Tree is a binary tree in which each node stores a value and can 
      [20] [40][60] [80]
 ```
 
-Because of this rule, an in-order traversal prints values in sorted order. Search, insertion, and deletion follow only one path from the root to find a value.
+Because of this rule, an in-order traversal prints values in sorted order. Search, insertion, and deletion follow one path from the root to find a value.
 
 ---
 
@@ -54,12 +54,12 @@ Most functions have a **public wrapper** (`insert`, `remove`, ...) that calls a 
 
 # 2. Helper Functions
 
-\<details>
-\<summary>\<b>clear(Node\* current)\</b> — Free every node\</summary>
+<details>
+<summary><b>clear(Node* current)</b> — Free every node</summary>
 
 ### Purpose
 
-Deletes all nodes of the tree. It first deletes the left and right subtrees, then deletes the current node. This function is called by the destructor.
+Deletes all nodes of the tree. First, it deletes the left and right subtrees, then it deletes the current node. This function is called by the destructor.
 
 ### Code
 
@@ -82,16 +82,16 @@ void clear(Node* current)
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details>
-\<summary>\<b>getHeight(Node\* root)\</b> — Height by recursion\</summary>
+<details>
+<summary><b>getHeight(Node* root)</b> — Height by recursion</summary>
 
 ### Purpose
 
-Finds the height of a subtree using recursion. An empty tree has height `0`, and a tree with one node has height `1`. It checks all nodes to calculate the height instead of using the stored `height` field.
+Finds the height of a subtree using recursion. An empty tree has height `0`, and a tree with one node has height `1`. It visits all nodes to calculate the height instead of using the stored `height` field.
 
 ### Code
 
@@ -115,12 +115,12 @@ int getHeight(Node* root)
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details>
-\<summary>\<b>minNode(Node\* temp)\</b> — Leftmost node\</summary>
+<details>
+<summary><b>minNode(Node* temp)</b> — Leftmost node</summary>
 
 ### Purpose
 
@@ -145,12 +145,12 @@ Node* minNode(Node* temp)
 - Time: `O(h)`
 - Space: `O(1)`
 
-\</details>
+</details>
 
 ---
 
-\<details>
-\<summary>\<b>maxNode(Node\* temp)\</b> — Rightmost node\</summary>
+<details>
+<summary><b>maxNode(Node* temp)</b> — Rightmost node</summary>
 
 ### Purpose
 
@@ -175,12 +175,12 @@ Node* maxNode(Node* temp)
 - Time: `O(h)`
 - Space: `O(1)`
 
-\</details>
+</details>
 
 ---
 
-\<details>
-\<summary>\<b>calculateHeight(Node\* temp)\</b> — Store a node's height\</summary>
+<details>
+<summary><b>calculateHeight(Node* temp)</b> — Store a node's height</summary>
 
 ### Purpose
 
@@ -202,15 +202,15 @@ void calculateHeight(Node* temp)
 
 ### Complexity
 
-- Time: `O(n)` (because `getHeight()` checks the subtrees)
+- Time: `O(n)` (because `getHeight()` visits the subtrees)
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details>
-\<summary>\<b>printAtLevel(Node\* root, int level)\</b> — Print one level\</summary>
+<details>
+<summary><b>printAtLevel(Node* root, int level)</b> — Print one level</summary>
 
 ### Purpose
 
@@ -244,14 +244,14 @@ void printAtLevel(Node* root, int level)
 - Time: `O(n)` worst case (it may visit every node above the requested level)
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
 # 3. Constructor and Destructor
 
-\<details>
-\<summary>\<b>BST()\</b> — Default constructor\</summary>
+<details>
+<summary><b>BST()</b> — Default constructor</summary>
 
 ### Purpose
 
@@ -266,12 +266,12 @@ BST()
 }
 ```
 
-\</details>
+</details>
 
 ---
 
-\<details>
-\<summary>\<b>\~BST()\</b> — Destructor\</summary>
+<details>
+<summary><b>~BST()</b> — Destructor</summary>
 
 ### Purpose
 
@@ -292,17 +292,18 @@ Deletes all nodes by calling `clear(root)`. After deleting the tree, it sets `ro
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
 # 4. Insertion
 
-\<details> \<summary>\<b>add(Node\* temp, int data)\</b> — Recursive insert\</summary>
+<details>
+<summary><b>add(Node* temp, int data)</b> — Recursive insert</summary>
 
 ### Purpose
 
-Checks the current node and decides where the new value should go. If the value is smaller, it moves left. If it is larger, it moves right. When it finds an empty position (`NULL`), it creates a new node there. If the value already exists, nothing happens.
+Checks the current node to decide where the new value should go. If the value is smaller, it moves left. If it is larger, it moves right. When it finds an empty position (`NULL`), it creates a new node there. If the value already exists, nothing happens.
 
 Each recursive call returns the updated subtree, which is connected back to its parent.
 
@@ -353,11 +354,12 @@ Insert 35 into:        [50]
 - Time: `O(h)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>insert(int data)\</b> — Public insertion\</summary>
+<details>
+<summary><b>insert(int data)</b> — Public insertion</summary>
 
 ### Purpose
 
@@ -377,13 +379,14 @@ void insert(int data)
 - Time: `O(h)` — `O(log n)` on average, `O(n)` for a skewed tree (e.g. inserting already-sorted data)
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
 # 5. Searching
 
-\<details> \<summary>\<b>search(Node\* temp, int data) const\</b> — Recursive search\</summary>
+<details>
+<summary><b>search(Node* temp, int data) const</b> — Recursive search</summary>
 
 ### Purpose
 
@@ -416,11 +419,12 @@ Node* search(Node* temp, int data) const
 - Time: `O(h)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>search(int key)\</b> — Public search\</summary>
+<details>
+<summary><b>search(int key)</b> — Public search</summary>
 
 ### Purpose
 
@@ -440,11 +444,12 @@ Node* search(int key)
 - Time: `O(h)` — `O(log n)` on average, `O(n)` worst case
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>getMin() / getMax()\</b> — Smallest and largest value\</summary>
+<details>
+<summary><b>getMin() / getMax()</b> — Smallest and largest value</summary>
 
 ### Purpose
 
@@ -483,7 +488,7 @@ int getMax()
 
 Both functions assume that the tree is not empty. If `root` is `NULL`, they try to access `data` through a `NULL` pointer, which causes undefined behaviour.
 
-\</details>
+</details>
 
 ---
 
@@ -505,7 +510,8 @@ Case 1: Leaf             Case 2: One child            Case 3: Two children
                                                      from the right subtree.
 ```
 
-\<details> \<summary>\<b>remove(Node\* temp, int key)\</b> — Recursive delete\</summary>
+<details>
+<summary><b>remove(Node* temp, int key)</b> — Recursive delete</summary>
 
 ### Purpose
 
@@ -588,11 +594,12 @@ After copying the successor's value, the function continues to check the `key` a
 - Time: `O(h)` — `O(log n)` on average, `O(n)` worst case
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>remove(int key)\</b> — Public deletion\</summary>
+<details>
+<summary><b>remove(int key)</b> — Public deletion</summary>
 
 ### Purpose
 
@@ -614,13 +621,14 @@ void remove(int key)
 - Time: `O(h)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
 # 7. Update
 
-\<details> \<summary>\<b>update(Node\* temp, int oldVal, int newVal)\</b> — Recursive update\</summary>
+<details>
+<summary><b>update(Node* temp, int oldVal, int newVal)</b> — Recursive update</summary>
 
 ### Purpose
 
@@ -666,11 +674,12 @@ For a safe update, first remove the old value and then insert the new value usin
 - Time: `O(h)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>update(int oldVal, int newVal)\</b> — Public update\</summary>
+<details>
+<summary><b>update(int oldVal, int newVal)</b> — Public update</summary>
 
 ### Purpose
 
@@ -690,7 +699,7 @@ void update(int oldVal, int newVal)
 - Time: `O(h)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
@@ -708,7 +717,8 @@ Preorder  (Root, Left, Right) → 2 1 3
 Postorder (Left, Right, Root) → 1 3 2
 ```
 
-\<details> \<summary>\<b>inorder(Node\* temp)\</b> — Left, Root, Right\</summary>
+<details>
+<summary><b>inorder(Node* temp)</b> — Left, Root, Right</summary>
 
 ### Purpose
 
@@ -735,11 +745,12 @@ void inorder(Node* temp)
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>preorder(Node\* temp)\</b> — Root, Left, Right\</summary>
+<details>
+<summary><b>preorder(Node* temp)</b> — Root, Left, Right</summary>
 
 ### Purpose
 
@@ -766,11 +777,12 @@ void preorder(Node* temp)
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>postorder(Node\* temp)\</b> — Left, Right, Root\</summary>
+<details>
+<summary><b>postorder(Node* temp)</b> — Left, Right, Root</summary>
 
 ### Purpose
 
@@ -797,11 +809,12 @@ void postorder(Node* temp)
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>displayInorder() / displayPreorder() / displayPostorder()\</b> — Public traversals\</summary>
+<details>
+<summary><b>displayInorder() / displayPreorder() / displayPostorder()</b> — Public traversals</summary>
 
 ### Purpose
 
@@ -831,7 +844,7 @@ void displayPreorder()
 - Time: `O(n)`
 - Space: `O(h)` recursion stack
 
-\</details>
+</details>
 
 ---
 
@@ -848,7 +861,8 @@ Level 1: 2
 Level 2: 1 3
 ```
 
-\<details> \<summary>\<b>levelorderUsingQueue()\</b> — Breadth-first search with a queue\</summary>
+<details>
+<summary><b>levelorderUsingQueue()</b> — Breadth-first search with a queue</summary>
 
 ### Purpose
 
@@ -892,11 +906,12 @@ void levelorderUsingQueue()
 
 This function does not check whether the tree is empty. If `root` is `NULL`, it adds `NULL` to the queue and then tries to access its data, causing undefined behaviour.
 
-\</details>
+</details>
 
 ---
 
-\<details> \<summary>\<b>levelorderUsingHeight()\</b> — Level by level using height and printAtLevel()\</summary>
+<details>
+<summary><b>levelorderUsingHeight()</b> — Level by level using height and printAtLevel()</summary>
 
 ### Purpose
 
@@ -928,34 +943,34 @@ There is an issue in the loop. The `printAtLevel()` function starts counting lev
 
 To fix it, start the loop from `1` and continue while `i <= h`.
 
-\</details>
+</details>
 
 ---
 
 # 10. Complete Function Checklist
 
-| #  | Function                             | Category    |
-| -- | ------------------------------------ | ----------- |
-| 1  | `Node()`                             | Node        |
-| 2  | `clear()`                            | Helper      |
-| 3  | `getHeight()`                        | Helper      |
-| 4  | `minNode()`                          | Helper      |
-| 5  | `maxNode()`                          | Helper      |
-| 6  | `calculateHeight()`                  | Helper      |
-| 7  | `printAtLevel()`                     | Helper      |
-| 8  | `BST()`                              | Constructor |
-| 9  | `~BST()`                             | Destructor  |
-| 10 | `add()` / `insert()`                 | Insertion   |
-| 11 | `search()` (private + public)        | Searching   |
-| 12 | `getMin()`                           | Searching   |
-| 13 | `getMax()`                           | Searching   |
-| 14 | `remove()` (private + public)        | Deletion    |
-| 15 | `update()` (private + public)        | Update      |
-| 16 | `inorder()` / `displayInorder()`     | Traversal   |
-| 17 | `preorder()` / `displayPreorder()`   | Traversal   |
-| 18 | `postorder()` / `displayPostorder()` | Traversal   |
-| 19 | `levelorderUsingQueue()`             | Level-order |
-| 20 | `levelorderUsingHeight()`            | Level-order |
+| # | Function | Category |
+|---|---|---|
+| 1 | `Node()` | Node |
+| 2 | `clear()` | Helper |
+| 3 | `getHeight()` | Helper |
+| 4 | `minNode()` | Helper |
+| 5 | `maxNode()` | Helper |
+| 6 | `calculateHeight()` | Helper |
+| 7 | `printAtLevel()` | Helper |
+| 8 | `BST()` | Constructor |
+| 9 | `~BST()` | Destructor |
+| 10 | `add()` / `insert()` | Insertion |
+| 11 | `search()` (private + public) | Searching |
+| 12 | `getMin()` | Searching |
+| 13 | `getMax()` | Searching |
+| 14 | `remove()` (private + public) | Deletion |
+| 15 | `update()` (private + public) | Update |
+| 16 | `inorder()` / `displayInorder()` | Traversal |
+| 17 | `preorder()` / `displayPreorder()` | Traversal |
+| 18 | `postorder()` / `displayPostorder()` | Traversal |
+| 19 | `levelorderUsingQueue()` | Level-order |
+| 20 | `levelorderUsingHeight()` | Level-order |
 
 ---
 
@@ -963,18 +978,18 @@ To fix it, start the loop from `1` and continue while `i <= h`.
 
 `h` = height of the tree. For a balanced BST `h ≈ log n`; for a skewed BST `h = n`. A normal BST does **not** balance itself, so its worst-case height can become `n`.
 
-| Operation                                         |      Average | Worst Case |
-| ------------------------------------------------- | -----------: | ---------: |
-| `insert()`                                        |   `O(log n)` |     `O(n)` |
-| `search()`                                        |   `O(log n)` |     `O(n)` |
-| `remove()`                                        |   `O(log n)` |     `O(n)` |
-| `update()`                                        |   `O(log n)` |     `O(n)` |
-| `getMin()` / `getMax()`                           |   `O(log n)` |     `O(n)` |
-| `displayInorder()` / `Preorder()` / `Postorder()` |       `O(n)` |     `O(n)` |
-| `levelorderUsingQueue()`                          |       `O(n)` |     `O(n)` |
-| `levelorderUsingHeight()`                         | `O(n log n)` |    `O(n²)` |
-| `getHeight()` / `calculateHeight()`               |       `O(n)` |     `O(n)` |
-| Destructor                                        |       `O(n)` |     `O(n)` |
+| Operation | Average | Worst Case |
+|---|---:|---:|
+| `insert()` | `O(log n)` | `O(n)` |
+| `search()` | `O(log n)` | `O(n)` |
+| `remove()` | `O(log n)` | `O(n)` |
+| `update()` | `O(log n)` | `O(n)` |
+| `getMin()` / `getMax()` | `O(log n)` | `O(n)` |
+| `displayInorder()` / `Preorder()` / `Postorder()` | `O(n)` | `O(n)` |
+| `levelorderUsingQueue()` | `O(n)` | `O(n)` |
+| `levelorderUsingHeight()` | `O(n log n)` | `O(n²)` |
+| `getHeight()` / `calculateHeight()` | `O(n)` | `O(n)` |
+| Destructor | `O(n)` | `O(n)` |
 
 ---
 
@@ -994,29 +1009,24 @@ To fix it, start the loop from `1` and continue while `i <= h`.
 # 13. Operation Categories
 
 ### Structure
-
 - Node
 - Helper Functions (`clear`, `getHeight`, `minNode`, `maxNode`, `calculateHeight`, `printAtLevel`)
 
 ### Construction & Memory
-
 - Default Constructor
 - Destructor
 
 ### Modification
-
 - Insertion (`insert`)
 - Deletion (`remove`)
 - Update (`update`)
 
 ### Searching
-
 - `search()`
 - `getMin()`
 - `getMax()`
 
 ### Traversal
-
 - Inorder
 - Preorder
 - Postorder
